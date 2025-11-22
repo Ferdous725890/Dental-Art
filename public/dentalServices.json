@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "ফাঁকা দাঁতের চিকিৎসা",
+    "image": "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 2,
+    "name": "রুট ক্যানেল চিকিৎসা",
+    "image": "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 3,
+    "name": "ডেন্টাল ফিলিং",
+    "image": "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 4,
+    "name": "আঁকা-বাঁকা দাঁতের চিকিৎসা",
+    "image": "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 5,
+    "name": "স্কেলিং + পলিশিং",
+    "image": "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 6,
+    "name": "নতুন দাঁত লাগানো",
+    "image": "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 7,
+    "name": "দাঁত তোলা",
+    "image":  "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 8,
+    "name": "ডেন্টাল ইমপ্ল্যান্ট",
+    "image":  "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  },
+  {
+    "id": 9,
+    "name": "আরো দেখুন",
+    "image":  "https://www.aae.org/patients/wp-content/uploads/sites/3/2017/08/Infected-tooth-270x300.jpg"
+  }
+]
